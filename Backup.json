@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "exportDate": "2026-11-30T05:46:07.281Z",
+  "exportDate": "2026-12-01T08:29:30.405Z",
   "data": {
     "tabunganBersama_users": [
       {
@@ -397,12 +397,12 @@
         "email": "",
         "phone": "",
         "rekening": "8894936052",
-        "saldo": 750000,
+        "saldo": 850000,
         "points": 1,
         "role": "nasabah",
         "interestRate": 0.25,
         "level": "bronze",
-        "point": 15
+        "point": 17
       },
       {
         "id": "user-1774835822029",
@@ -613,6 +613,18 @@
       }
     ],
     "tabunganBersama_transactions": [
+      {
+        "id": "TRX-1796113754749",
+        "timestamp": "2026-12-01T08:29:14.749Z",
+        "nasabahId": "Suci",
+        "nasabahName": "Suci",
+        "amount": 100000,
+        "description": "Setoran",
+        "pointEarned": 2,
+        "balanceBefore": 750000,
+        "balanceAfter": 850000,
+        "jenis": "Setoran"
+      },
       {
         "id": "TRX-1796017548798",
         "timestamp": "2026-11-30T05:45:48.798Z",
