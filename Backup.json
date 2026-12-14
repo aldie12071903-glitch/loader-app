@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "exportDate": "2026-12-12T06:02:58.491Z",
+  "exportDate": "2026-12-14T04:13:11.468Z",
   "data": {
     "tabunganBersama_users": [
       {
@@ -397,12 +397,12 @@
         "email": "",
         "phone": "",
         "rekening": "8894936052",
-        "saldo": 850000,
+        "saldo": 1000000,
         "points": 1,
         "role": "nasabah",
         "interestRate": 0.25,
         "level": "bronze",
-        "point": 17
+        "point": 20
       },
       {
         "id": "user-1774835822029",
@@ -529,12 +529,12 @@
         "email": "",
         "phone": "",
         "rekening": "8856019618",
-        "saldo": 2900000,
+        "saldo": 3000000,
         "points": 4,
         "role": "nasabah",
         "interestRate": 0.25,
         "level": "bronze",
-        "point": 58
+        "point": 60
       },
       {
         "id": "user-1774838217630",
@@ -613,6 +613,30 @@
       }
     ],
     "tabunganBersama_transactions": [
+      {
+        "id": "TRX-1797221455177",
+        "timestamp": "2026-12-14T04:10:55.177Z",
+        "nasabahId": "Nanik",
+        "nasabahName": "Nanik",
+        "amount": 100000,
+        "description": "Setoran",
+        "pointEarned": 2,
+        "balanceBefore": 2900000,
+        "balanceAfter": 3000000,
+        "jenis": "Setoran"
+      },
+      {
+        "id": "TRX-1797221388183",
+        "timestamp": "2026-12-14T04:09:48.183Z",
+        "nasabahId": "Suci",
+        "nasabahName": "Suci",
+        "amount": 150000,
+        "description": "Setoran",
+        "pointEarned": 3,
+        "balanceBefore": 850000,
+        "balanceAfter": 1000000,
+        "jenis": "Setoran"
+      },
       {
         "id": "TRX-1797055374232",
         "timestamp": "2026-12-12T06:02:54.232Z",
