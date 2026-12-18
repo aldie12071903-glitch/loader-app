@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "exportDate": "2026-12-16T02:11:27.771Z",
+  "exportDate": "2026-12-18T08:47:02.602Z",
   "data": {
     "tabunganBersama_users": [
       {
@@ -54,12 +54,12 @@
         "email": "",
         "phone": "",
         "rekening": "8842610044",
-        "saldo": 3500000,
+        "saldo": 3600000,
         "points": 18,
         "role": "nasabah",
         "interestRate": 0.25,
         "level": "silver",
-        "point": 74
+        "point": 76
       },
       {
         "id": "user-1774834643367",
@@ -589,12 +589,12 @@
         "email": "",
         "phone": "",
         "rekening": "8801932716",
-        "saldo": 1750000,
+        "saldo": 1850000,
         "points": 3,
         "role": "nasabah",
         "interestRate": 0.25,
         "level": "bronze",
-        "point": 35
+        "point": 37
       },
       {
         "id": "user-1775878498342",
@@ -613,6 +613,30 @@
       }
     ],
     "tabunganBersama_transactions": [
+      {
+        "id": "TRX-1797567649546",
+        "timestamp": "2026-12-18T04:20:49.546Z",
+        "nasabahId": "Gino",
+        "nasabahName": "Gino",
+        "amount": 100000,
+        "description": "Setoran",
+        "pointEarned": 2,
+        "balanceBefore": 3500000,
+        "balanceAfter": 3600000,
+        "jenis": "Setoran"
+      },
+      {
+        "id": "TRX-1797561828732",
+        "timestamp": "2026-12-18T02:43:48.732Z",
+        "nasabahId": "Supar",
+        "nasabahName": "Supar",
+        "amount": 100000,
+        "description": "Setoran",
+        "pointEarned": 2,
+        "balanceBefore": 1750000,
+        "balanceAfter": 1850000,
+        "jenis": "Setoran"
+      },
       {
         "id": "TRX-1797387078415",
         "timestamp": "2026-12-16T02:11:18.415Z",
