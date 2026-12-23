@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "exportDate": "2026-12-22T08:30:51.156Z",
+  "exportDate": "2026-12-23T06:57:18.744Z",
   "data": {
     "tabunganBersama_users": [
       {
@@ -308,12 +308,12 @@
         "email": "",
         "phone": "",
         "rekening": "8883788177",
-        "saldo": 5100000,
+        "saldo": 5700000,
         "points": 20,
         "role": "nasabah",
         "interestRate": 0.25,
         "level": "bronze",
-        "point": 145
+        "point": 157
       },
       {
         "id": "user-1774835604935",
@@ -613,6 +613,18 @@
       }
     ],
     "tabunganBersama_transactions": [
+      {
+        "id": "TRX-1798009009786",
+        "timestamp": "2026-12-23T06:56:49.786Z",
+        "nasabahId": "Ekoinov",
+        "nasabahName": "Eko Inova",
+        "amount": 600000,
+        "description": "Setoran",
+        "pointEarned": 12,
+        "balanceBefore": 5100000,
+        "balanceAfter": 5700000,
+        "jenis": "Setoran"
+      },
       {
         "id": "TRX-1797928240505",
         "timestamp": "2026-12-22T08:30:40.505Z",
