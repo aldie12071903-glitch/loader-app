@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "exportDate": "2026-12-26T02:24:54.081Z",
+  "exportDate": "2026-12-26T02:27:31.236Z",
   "data": {
     "tabunganBersama_users": [
       {
@@ -59,7 +59,7 @@
         "role": "nasabah",
         "interestRate": 0.25,
         "level": "Silver",
-        "point": 376
+        "point": 316
       },
       {
         "id": "user-1774834643367",
@@ -4281,7 +4281,7 @@
       {
         "id": 1,
         "nama": "Paket Buka Bersama 2027 (free)",
-        "poin_dibutuhkan": 650,
+        "poin_dibutuhkan": 500,
         "gambar_url": "https://asset.kompas.com/crops/uBCyA1RGGBfdgXrjPoqtHas5tH8=/0x0:1000x667/1200x800/data/photo/2021/04/13/607538e062cad.jpg"
       },
       {
