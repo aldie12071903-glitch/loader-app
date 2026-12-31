@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "exportDate": "2026-12-30T08:02:35.710Z",
+  "exportDate": "2026-12-31T02:34:57.544Z",
   "data": {
     "tabunganBersama_users": [
       {
@@ -293,12 +293,12 @@
         "email": "",
         "phone": "",
         "rekening": "8800702041",
-        "saldo": 4050000,
+        "saldo": 4850000,
         "points": 31,
         "role": "nasabah",
         "interestRate": 0.25,
         "level": "Silver",
-        "point": 177
+        "point": 193
       },
       {
         "id": "user-1774835596852",
@@ -613,6 +613,18 @@
       }
     ],
     "tabunganBersama_transactions": [
+      {
+        "id": "TRX-1798684494478",
+        "timestamp": "2026-12-31T02:34:54.478Z",
+        "nasabahId": "Ekowates",
+        "nasabahName": "Eko Wates",
+        "amount": 800000,
+        "description": "Setoran",
+        "pointEarned": 16,
+        "balanceBefore": 4050000,
+        "balanceAfter": 4850000,
+        "jenis": "Setoran"
+      },
       {
         "id": "TRX-1798617651173",
         "timestamp": "2026-12-30T08:00:51.173Z",
